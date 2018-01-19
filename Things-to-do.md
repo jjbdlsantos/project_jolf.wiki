@@ -18,4 +18,5 @@
 * lots of unused variables that hasn't been cleaned up yet
 * lots of debug/test code that isn't needed anymore
 * math calculations in MouseTracking is a bit messy
+* code style guide?
 * needs more commenting
