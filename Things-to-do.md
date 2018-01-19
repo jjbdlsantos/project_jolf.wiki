@@ -7,6 +7,9 @@
 * still possible to enact super high force on ball
 * high speed objects clip through walls/other objects
 
+# Graphics
+* Assets for different guns
+
 # Architecture 
 * Why does BallMovement contain the code to fire bullets?
 * Maybe find a better name for InputForce.cs
