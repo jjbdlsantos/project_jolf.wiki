@@ -1,0 +1,16 @@
+# Dev work
+* Implement proper bullet trajectory/aiming
+* Implement the actual objective of a golf game (to sink a ball in a hole)
+* Start looking into firing different types of guns
+
+# Fixes/Upgrades
+* still possible to enact super high force on ball
+* high speed objects clip through walls/other objects
+
+# Architecture 
+* Why does BallMovement contain the code to fire bullets?
+* Maybe find a better name for InputForce.cs
+
+# Misc
+* lots of unused variables that hasn't been cleaned up yet
+* lots of debug/test code that isn't needed anymore
