@@ -14,6 +14,9 @@
 * Why does BallMovement contain the code to fire bullets?
 * Maybe find a better name for InputForce.cs
 
+#UI
+* There is no UI...
+
 # Misc
 * lots of unused variables that hasn't been cleaned up yet
 * lots of debug/test code that isn't needed anymore
