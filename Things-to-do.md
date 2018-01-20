@@ -14,7 +14,7 @@
 # Architecture 
 * Why does BallMovement contain the code to fire bullets?
 * Maybe find a better name for InputForce.cs
-* All physics related functions should be occur in a FixedUpdate() method (not Update())
+* All physics related functions should occur in a FixedUpdate() method (not Update())
 
 # UI
 * There is no UI...
