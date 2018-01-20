@@ -6,6 +6,7 @@
 # Fixes/Upgrades
 * still possible to enact super high force on ball
 * high speed objects clip through walls/other objects
+* z-rotation of ball/player offsets mouse tracking
 
 # Graphics
 * Assets for different guns
