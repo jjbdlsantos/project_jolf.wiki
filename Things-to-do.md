@@ -15,6 +15,7 @@
 * Why does BallMovement contain the code to fire bullets?
 * Maybe find a better name for InputForce.cs
 * All physics related functions should occur in a FixedUpdate() method (not Update())
+* Use Awake() for music player (awake function is good for singleton design)
 
 # UI
 * There is no UI...
