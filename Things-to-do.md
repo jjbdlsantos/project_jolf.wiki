@@ -2,6 +2,8 @@
 * Implement the actual objective of a golf game (to sink a ball in a hole)
 * Start looking into firing different types of guns
 * Start looking into networking play
+* Local multiplayer - turn-based
+* Camera tracking of ball
 
 # Fixes/Upgrades
 * still possible to enact super high force on ball 
